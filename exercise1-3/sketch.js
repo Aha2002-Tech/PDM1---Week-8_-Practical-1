@@ -91,4 +91,5 @@ class Sprite {
     getImage() {
         return this.#img;
     }
+    
 }
